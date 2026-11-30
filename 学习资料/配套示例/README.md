@@ -1,5 +1,7 @@
 # 按操作系统选择代码入口
 
+继续学习操作系统：新增 [进程与内存实验](进程与内存实验.md)，分别观察进程状态与回收、私有与共享内存、按需分页、fork 写时复制；直接运行独立脚本，不改变原有四个 Python 示例入口。
+
 | 你的系统 | 独立安装与运行说明 | 运行入口 |
 | --- | --- | --- |
 | macOS，Apple Silicon / Intel | [macOS](macOS/README.md) | `bash macOS/run_examples.sh python` |
