@@ -1,0 +1,158 @@
+{
+  "snapshot_date": "2026-12-01",
+  "executed_at": "2026-12-01T14:16:47+08:00",
+  "base_commit": "a6b389a67bbca1c4151befe734ef650a4bea4f50",
+  "scope": "Teaching examples; no system security, FPGA, or formal proof claims",
+  "source_sha256": {
+    "学习资料/配套示例/safety_gate.sv": "ea9ef902ee66c3dfdd6c96e26e9d859ba02e4f56038ff47b27d9694368f04dec",
+    "学习资料/配套示例/SafetyGate.scala": "2dc3b29c749755b4277047c7fd622b5286d6987ff50cc852678046751fb4d465",
+    "学习资料/配套示例/SyntaxBasics.scala": "6c8922f901f4c205ed26cb0d616b5e42d73fe795ad368ad510d1eb76ca28b4fa",
+    "学习资料/配套示例/os_lifecycle_lab.py": "737212606a2ee96ad99c4190d9ca663122a2cbfb96e7482473c9bc22887454fc",
+    "学习资料/配套示例/os_memory_lab.py": "9f237cfb6aa95e2ae0fd415a59e96a3f290c3bfb7a6c21a70f19f86dc86253a4"
+  },
+  "results": [
+    {
+      "name": "rtl_six",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/vscode_run.py",
+        "rtl"
+      ],
+      "returncode": 0,
+      "stdout": "RUN: /usr/bin/iverilog -g2012 -s mux2_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case1.vvp /mnt/d/Projects/毕设/学习资料/配套示例/mux2.sv /mnt/d/Projects/毕设/学习资料/配套示例/mux2_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case1.vvp\nPASS mux2: 8 combinations\n/mnt/d/Projects/毕设/学习资料/配套示例/mux2_tb.sv:14: $finish called at 8000 (1ps)\nRUN: /usr/bin/iverilog -g2012 -s counter4_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case2.vvp /mnt/d/Projects/毕设/学习资料/配套示例/counter4.sv /mnt/d/Projects/毕设/学习资料/配套示例/counter4_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case2.vvp\nVCD info: dumpfile counter4.vcd opened for output.\nreset=1 enable=1 count=0\nreset=0 enable=1 count=1\nreset=0 enable=0 count=1\nreset=0 enable=1 count=2\nreset=0 enable=1 count=3\nreset=0 enable=1 count=4\nreset=0 enable=1 count=5\nreset=0 enable=1 count=6\nreset=0 enable=1 count=7\nreset=0 enable=1 count=8\nreset=0 enable=1 count=9\nreset=0 enable=1 count=10\nreset=0 enable=1 count=11\nreset=0 enable=1 count=12\nreset=0 enable=1 count=13\nreset=0 enable=1 count=14\nreset=0 enable=1 count=15\nreset=0 enable=1 count=0\nreset=1 enable=0 count=0\nPASS counter4: reset/hold/increment/wrap\n/mnt/d/Projects/毕设/学习资料/配套示例/counter4_tb.sv:29: $finish called at 196000 (1ps)\nRUN: /usr/bin/iverilog -g2012 -s safety_gate_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case3.vvp /mnt/d/Projects/毕设/学习资料/配套示例/safety_gate.sv /mnt/d/Projects/毕设/学习资料/配套示例/safety_gate_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case3.vvp\nPASS safety_gate: policy/latch/reset priority\n/mnt/d/Projects/毕设/学习资料/配套示例/safety_gate_tb.sv:31: $finish called at 86000 (1ps)\nRUN: /usr/bin/iverilog -g2012 -s safety_gate_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case4.vvp /mnt/d/Projects/毕设/学习资料/配套示例/SafetyGate.generated.sv /mnt/d/Projects/毕设/学习资料/配套示例/chisel_gate_adapter.sv /mnt/d/Projects/毕设/学习资料/配套示例/safety_gate_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case4.vvp\nPASS safety_gate: policy/latch/reset priority\n/mnt/d/Projects/毕设/学习资料/配套示例/safety_gate_tb.sv:31: $finish called at 86000 (1ps)\nRUN: /usr/bin/iverilog -g2012 -s syntax_basics_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case5.vvp /mnt/d/Projects/毕设/学习资料/配套示例/syntax_basics.sv /mnt/d/Projects/毕设/学习资料/配套示例/syntax_basics_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case5.vvp\nVCD info: dumpfile syntax_basics.vcd opened for output.\nPASS syntax_basics: 262144 combinations plus counter checks\n/mnt/d/Projects/毕设/学习资料/配套示例/syntax_basics_tb.sv:59: $finish called at 262344000 (1ps)\nRUN: /usr/bin/iverilog -g2012 -s syntax_basics_tb -o /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case6.vvp /mnt/d/Projects/毕设/学习资料/配套示例/SyntaxBasics.generated.sv /mnt/d/Projects/毕设/学习资料/配套示例/syntax_chisel_adapter.sv /mnt/d/Projects/毕设/学习资料/配套示例/syntax_basics_tb.sv\nRUN: /usr/bin/vvp /mnt/d/Projects/毕设/学习资料/配套示例/.outputs/case6.vvp\nVCD info: dumpfile syntax_basics.vcd opened for output.\nPASS syntax_basics: 262144 combinations plus counter checks\n/mnt/d/Projects/毕设/学习资料/配套示例/syntax_basics_tb.sv:59: $finish called at 262344000 (1ps)\nPASS: all RTL examples (including the supplied Chisel-generated module)\n",
+      "stderr": "",
+      "pass_lines": [
+        "PASS mux2: 8 combinations",
+        "PASS counter4: reset/hold/increment/wrap",
+        "PASS safety_gate: policy/latch/reset priority",
+        "PASS safety_gate: policy/latch/reset priority",
+        "PASS syntax_basics: 262144 combinations plus counter checks",
+        "PASS syntax_basics: 262144 combinations plus counter checks",
+        "PASS: all RTL examples (including the supplied Chisel-generated module)"
+      ]
+    },
+    {
+      "name": "python_four",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/vscode_run.py",
+        "python"
+      ],
+      "returncode": 0,
+      "stdout": "RUN: /usr/bin/python3 /mnt/d/Projects/毕设/学习资料/配套示例/process_demo.py\nparent pid=401\ncreated child pid=408\nchild pid= 408 ppid= 401\nchild done\nwait returned, exit code=0\nRUN: /usr/bin/python3 /mnt/d/Projects/毕设/学习资料/配套示例/pipe_demo.py\nparent received: hello from child\nRUN: /usr/bin/python3 /mnt/d/Projects/毕设/学习资料/配套示例/terminate_demo.py\nchild ended; exit code = -15\nRUN: /usr/bin/python3 /mnt/d/Projects/毕设/学习资料/配套示例/policy_model.py\nPASS policy_model: 8 checks\nPASS: all Python examples\n",
+      "stderr": "",
+      "pass_lines": [
+        "PASS policy_model: 8 checks",
+        "PASS: all Python examples"
+      ]
+    },
+    {
+      "name": "os_lifecycle",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/os_lifecycle_lab.py"
+      ],
+      "returncode": 0,
+      "stdout": "Parent PID=308, child PID=400\n1. S: child waits for pipe input; it is not busy-spinning\n2. T: stopped; its address space is still retained\n3. S: resumed, but still waiting for pipe input\n4. Z: execution ended; exit information awaits wait()\n5. wait(): exit=0, /proc entry=None\nPASS lifecycle: S -> T -> S -> Z -> reaped\n",
+      "stderr": "",
+      "pass_lines": [
+        "PASS lifecycle: S -> T -> S -> Z -> reaped"
+      ]
+    },
+    {
+      "name": "os_memory_three",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/os_memory_lab.py",
+        "all"
+      ],
+      "returncode": 0,
+      "stdout": "Child PID=407: private=99, shared=99\nParent PID=315: private=10, shared=99\nPASS isolation: private stays 10, shared changes to 99\nRequested mapping: 16 MiB, base page=4096 bytes\n1. Mapped, not touched: VMA_Size=16384 KiB, Rss=0 KiB, Pss=0 KiB, Private_Dirty=0 KiB\n2. Wrote one byte per page in first half: VMA_Size=16384 KiB, Rss=8192 KiB, Pss=8192 KiB, Private_Dirty=8192 KiB\n3. Wrote one byte per page in second half: VMA_Size=16384 KiB, Rss=16384 KiB, Pss=16384 KiB, Private_Dirty=16384 KiB\nPASS demand: observed before/after page residency; exact counts vary\n4. close(): this mapping is released; the Python process still runs\nCOW uses a single-threaded, standalone fork demo.\nChild PID=419, virtual base=0x7ecd66400000\nChild before writing: VMA_Size=8192 KiB, Rss=8192 KiB, Pss=4096 KiB, Private_Dirty=0 KiB\nParent PID=315, virtual base=0x7ecd66400000\nParent while child still shares original pages: VMA_Size=8192 KiB, Rss=8192 KiB, Pss=4096 KiB, Private_Dirty=0 KiB\nChild after writing every page: VMA_Size=8192 KiB, Rss=8192 KiB, Pss=8192 KiB, Private_Dirty=8192 KiB\nChild first byte=99\nParent after child writes: VMA_Size=8192 KiB, Rss=8192 KiB, Pss=8192 KiB, Private_Dirty=8192 KiB\nParent first byte=10 (must stay 10)\nPASS COW: same virtual address, private writes, changed accounting\n",
+      "stderr": "",
+      "pass_lines": [
+        "PASS isolation: private stays 10, shared changes to 99",
+        "PASS demand: observed before/after page residency; exact counts vary",
+        "PASS COW: same virtual address, private writes, changed accounting"
+      ]
+    },
+    {
+      "name": "windows_memory_isolation",
+      "command": [
+        "py",
+        "-3",
+        "学习资料/配套示例/os_memory_lab.py",
+        "isolation"
+      ],
+      "returncode": 0,
+      "stdout": "Child PID=50576: private=99, shared=99\r\nParent PID=47736: private=10, shared=99\r\nPASS isolation: private stays 10, shared changes to 99\r\n",
+      "stderr": "",
+      "pass_lines": [
+        "PASS isolation: private stays 10, shared changes to 99"
+      ]
+    },
+    {
+      "name": "chisel",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/vscode_run.py",
+        "chisel"
+      ],
+      "returncode": 0,
+      "stdout": "Java 21: /usr/lib/jvm/java-21-openjdk-amd64\nRUN: /usr/local/bin/scala-cli run chisel_project.scala SafetyGate.scala --main-class EmitSafetyGate --server=false --java-home /usr/lib/jvm/java-21-openjdk-amd64\n// Generated by CIRCT firtool-1.133.0\nmodule SafetyGate(\t// SafetyGate.scala:4:7\n  input  clock,\t// SafetyGate.scala:4:7\n         reset,\t// SafetyGate.scala:4:7\n         io_request,\t// SafetyGate.scala:5:14\n         io_authorized,\t// SafetyGate.scala:5:14\n         io_killReq,\t// SafetyGate.scala:5:14\n  output io_allow,\t// SafetyGate.scala:5:14\n         io_stopped\t// SafetyGate.scala:5:14\n);\n\n  reg stopped;\t// SafetyGate.scala:12:24\n  always @(posedge clock) begin\t// SafetyGate.scala:4:7\n    if (reset)\t// SafetyGate.scala:4:7\n      stopped <= 1'h0;\t// SafetyGate.scala:12:24\n    else\t// SafetyGate.scala:4:7\n      stopped <= io_killReq | stopped;\t// SafetyGate.scala:12:24, :13:20, :14:13\n  end // always @(posedge)\n  assign io_allow = io_request & io_authorized & ~stopped;\t// SafetyGate.scala:4:7, :12:24, :17:{26,43,46}\n  assign io_stopped = stopped;\t// SafetyGate.scala:4:7, :12:24\nendmodule\n\n\n// ----- 8< ----- FILE \"verification/layers-SafetyGate-Verification.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SafetyGate_Verification\t// SafetyGate.scala:4:7\n  `define layers_SafetyGate_Verification\n`endif // not def layers_SafetyGate_Verification\n\n// ----- 8< ----- FILE \"verification/assert/layers-SafetyGate-Verification-Assert.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SafetyGate_Verification_Assert\t// SafetyGate.scala:4:7\n  `define layers_SafetyGate_Verification_Assert\n  `include \"layers-SafetyGate-Verification.sv\"\t// SafetyGate.scala:4:7\n`endif // not def layers_SafetyGate_Verification_Assert\n\n// ----- 8< ----- FILE \"verification/assume/layers-SafetyGate-Verification-Assume.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SafetyGate_Verification_Assume\t// SafetyGate.scala:4:7\n  `define layers_SafetyGate_Verification_Assume\n  `include \"layers-SafetyGate-Verification.sv\"\t// SafetyGate.scala:4:7\n`endif // not def layers_SafetyGate_Verification_Assume\n\n// ----- 8< ----- FILE \"verification/cover/layers-SafetyGate-Verification-Cover.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SafetyGate_Verification_Cover\t// SafetyGate.scala:4:7\n  `define layers_SafetyGate_Verification_Cover\n  `include \"layers-SafetyGate-Verification.sv\"\t// SafetyGate.scala:4:7\n`endif // not def layers_SafetyGate_Verification_Cover\n\nPASS: Chisel generation completed; inspect the printed RTL\n",
+      "stderr": "Warning: setting /mnt/d/Projects/毕设/学习资料/配套示例 as the project root directory for this run.\nChecking https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/\nChecked https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/\nDownloading https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/\nDownloaded https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/\nChecking https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/maven-metadata.xml\nChecked https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/maven-metadata.xml\nDownloading https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/maven-metadata.xml\nDownloaded https://repo.maven.apache.org/maven2/org/chipsalliance/chisel_2.13/maven-metadata.xml\n[\u001b[33mhint\u001b[0m] ./chisel_project.scala:2:16\n[\u001b[33mhint\u001b[0m] \"chisel is outdated, update to 7.17.0\"\n[\u001b[33mhint\u001b[0m]      chisel 7.2.0 -> org.chipsalliance::chisel:7.17.0\n[\u001b[33mhint\u001b[0m] //> using dep \"org.chipsalliance::chisel:7.2.0\"\n[\u001b[33mhint\u001b[0m]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "pass_lines": [
+        "PASS: Chisel generation completed; inspect the printed RTL"
+      ]
+    },
+    {
+      "name": "chisel_syntax",
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-24.04",
+        "--cd",
+        "D:\\Projects\\毕设",
+        "--exec",
+        "python3",
+        "学习资料/配套示例/vscode_run.py",
+        "chisel_syntax"
+      ],
+      "returncode": 0,
+      "stdout": "Java 21: /usr/lib/jvm/java-21-openjdk-amd64\nRUN: /usr/local/bin/scala-cli run chisel_project.scala SyntaxBasics.scala --main-class EmitSyntaxBasics --server=false --java-home /usr/lib/jvm/java-21-openjdk-amd64\n// Generated by CIRCT firtool-1.133.0\nmodule SyntaxBasics(\t// SyntaxBasics.scala:5:7\n  input        clock,\t// SyntaxBasics.scala:5:7\n               reset,\t// SyntaxBasics.scala:5:7\n               io_enable,\t// SyntaxBasics.scala:6:14\n  input  [7:0] io_a,\t// SyntaxBasics.scala:6:14\n               io_b,\t// SyntaxBasics.scala:6:14\n  input  [1:0] io_op,\t// SyntaxBasics.scala:6:14\n  output [7:0] io_y,\t// SyntaxBasics.scala:6:14\n  output [8:0] io_sumFull,\t// SyntaxBasics.scala:6:14\n  output [3:0] io_count\t// SyntaxBasics.scala:6:14\n);\n\n  wire [3:0][7:0] _GEN = {{8'h0}, {{io_a[3:0], io_b[3:0]}}, {io_a & io_b}, {io_a + io_b}};\t// SyntaxBasics.scala:15:22, :16:17, :17:{17,25}, :18:{17,25}, :19:{17,23,28,40}\n  reg  [3:0]      count;\t// SyntaxBasics.scala:23:22\n  always @(posedge clock) begin\t// SyntaxBasics.scala:5:7\n    if (reset)\t// SyntaxBasics.scala:5:7\n      count <= 4'h0;\t// SyntaxBasics.scala:23:22\n    else if (io_enable)\t// SyntaxBasics.scala:6:14\n      count <= count + 4'h1;\t// SyntaxBasics.scala:23:22, :24:36\n  end // always @(posedge)\n  assign io_y = _GEN[io_op];\t// SyntaxBasics.scala:5:7, :15:22, :16:17, :17:17, :18:17, :19:17\n  assign io_sumFull = {1'h0, io_a} + {1'h0, io_b};\t// SyntaxBasics.scala:5:7, :17:25, :22:22\n  assign io_count = count;\t// SyntaxBasics.scala:5:7, :23:22\nendmodule\n\n\n// ----- 8< ----- FILE \"verification/layers-SyntaxBasics-Verification.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SyntaxBasics_Verification\t// SyntaxBasics.scala:5:7\n  `define layers_SyntaxBasics_Verification\n`endif // not def layers_SyntaxBasics_Verification\n\n// ----- 8< ----- FILE \"verification/assert/layers-SyntaxBasics-Verification-Assert.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SyntaxBasics_Verification_Assert\t// SyntaxBasics.scala:5:7\n  `define layers_SyntaxBasics_Verification_Assert\n  `include \"layers-SyntaxBasics-Verification.sv\"\t// SyntaxBasics.scala:5:7\n`endif // not def layers_SyntaxBasics_Verification_Assert\n\n// ----- 8< ----- FILE \"verification/assume/layers-SyntaxBasics-Verification-Assume.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SyntaxBasics_Verification_Assume\t// SyntaxBasics.scala:5:7\n  `define layers_SyntaxBasics_Verification_Assume\n  `include \"layers-SyntaxBasics-Verification.sv\"\t// SyntaxBasics.scala:5:7\n`endif // not def layers_SyntaxBasics_Verification_Assume\n\n// ----- 8< ----- FILE \"verification/cover/layers-SyntaxBasics-Verification-Cover.sv\" ----- 8< -----\n\n// Generated by CIRCT firtool-1.133.0\n`ifndef layers_SyntaxBasics_Verification_Cover\t// SyntaxBasics.scala:5:7\n  `define layers_SyntaxBasics_Verification_Cover\n  `include \"layers-SyntaxBasics-Verification.sv\"\t// SyntaxBasics.scala:5:7\n`endif // not def layers_SyntaxBasics_Verification_Cover\n\nPASS: Chisel generation completed; inspect the printed RTL\n",
+      "stderr": "Warning: setting /mnt/d/Projects/毕设/学习资料/配套示例 as the project root directory for this run.\n[\u001b[33mhint\u001b[0m] ./chisel_project.scala:2:16\n[\u001b[33mhint\u001b[0m] \"chisel is outdated, update to 7.17.0\"\n[\u001b[33mhint\u001b[0m]      chisel 7.2.0 -> org.chipsalliance::chisel:7.17.0\n[\u001b[33mhint\u001b[0m] //> using dep \"org.chipsalliance::chisel:7.2.0\"\n[\u001b[33mhint\u001b[0m]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "pass_lines": [
+        "PASS: Chisel generation completed; inspect the printed RTL"
+      ]
+    }
+  ]
+}
